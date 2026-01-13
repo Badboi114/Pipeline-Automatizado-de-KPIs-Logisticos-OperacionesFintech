@@ -1,0 +1,247 @@
+📦 Pipeline Automatizado de KPIs Logísticos (OperacionesFintech)
+│
+├── 📂 data/                                     # Datos crudos
+│   └── envios_raw.csv                          # 10,000 envíos simulados (21 columnas)
+│
+├── 📂 output/                                   # Datos procesados
+│   └── envios_con_kpis.csv                     # 10,000 envíos con KPIs (42 columnas)
+│
+├── 📂 scripts/                                  # Scripts Python
+│   ├── 01_generar_datos_envios.py              # Generación de datos sintéticos
+│   ├── 02_etl_calculo_kpis.py                  # ETL y cálculo de KPIs
+│   ├── 03_analisis_exploratorio.py             # Análisis EDA completo
+│   └── run_pipeline.py                         # Ejecutor maestro con menú
+│
+├── 📂 docs/                                     # Documentación
+│   ├── Guia_Tableau.md                         # Tutorial completo de Tableau (40+ secciones)
+│   ├── Como_Presentar_Portfolio.md             # Guía para portafolio profesional
+│   └── Campos_Calculados_Tableau.md            # Referencia rápida de fórmulas
+│
+├── 📂 .venv/                                    # Entorno virtual Python (generado)
+│   └── Scripts/
+│       └── python.exe                          # Python 3.13.7
+│
+├── 📄 README.md                                 # Documentación completa del proyecto
+├── 📄 INICIO_RAPIDO.md                          # Guía de inicio en 3 pasos
+├── 📄 RESUMEN_PROYECTO.md                       # Estado y métricas del proyecto
+├── 📄 requirements.txt                          # Dependencias Python
+└── 📄 ESTRUCTURA_ARCHIVOS.txt                   # Este archivo
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 ESTADÍSTICAS DEL PROYECTO
+
+✅ Archivos Python:            4 scripts
+✅ Archivos de documentación:  6 archivos MD
+✅ Datos generados:            20,000 registros (raw + procesados)
+✅ Líneas de código:           ~1,200 líneas
+✅ KPIs calculados:            15+ métricas
+✅ Ciudades analizadas:        20 (España)
+✅ Transportistas:             6 empresas
+✅ Categorías de productos:    8 tipos
+✅ Rutas únicas:               380 combinaciones
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 DESCRIPCIÓN DE ARCHIVOS PRINCIPALES
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ DATOS                                                                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ • envios_raw.csv                                                            │
+│   Datos originales simulados de 10,000 envíos                              │
+│   Columnas: ID, fechas, origen, destino, transportista, costos, etc.       │
+│                                                                              │
+│ • envios_con_kpis.csv                                                       │
+│   Datos procesados con 42 columnas incluyendo:                             │
+│   - Lead_Time_Dias, OTD, Coste_Por_KM                                      │
+│   - Rentabilidad_EUR, Score_Desempeno                                      │
+│   - Clasificacion_Retraso, Densidad_Ruta                                   │
+│   - Métricas temporales (Mes, Trimestre, Día_Semana)                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ SCRIPTS                                                                      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ • 01_generar_datos_envios.py                                                │
+│   Genera dataset simulado con datos realistas de logística                 │
+│   Incluye: coordenadas GPS, perfiles de transportistas, etc.               │
+│   Tiempo de ejecución: ~5 segundos                                          │
+│                                                                              │
+│ • 02_etl_calculo_kpis.py                                                    │
+│   Pipeline ETL que calcula todos los KPIs operacionales                    │
+│   Incluye validación de calidad de datos                                   │
+│   Tiempo de ejecución: ~3 segundos                                          │
+│                                                                              │
+│ • 03_analisis_exploratorio.py                                               │
+│   Análisis EDA completo con reportes ejecutivos                            │
+│   Genera insights accionables por consola                                  │
+│   Tiempo de ejecución: ~2 segundos                                          │
+│                                                                              │
+│ • run_pipeline.py                                                           │
+│   Ejecutor maestro con menú interactivo                                    │
+│   Permite ejecutar todo el pipeline o pasos individuales                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ DOCUMENTACIÓN                                                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ • README.md (Archivo principal)                                             │
+│   Documentación completa del proyecto                                       │
+│   Incluye: instalación, uso, casos de uso, personalización                 │
+│                                                                              │
+│ • INICIO_RAPIDO.md                                                          │
+│   Guía rápida para ejecutar el proyecto en 3 pasos                         │
+│   Ideal para usuarios nuevos                                                │
+│                                                                              │
+│ • RESUMEN_PROYECTO.md                                                       │
+│   Estado actual, métricas y próximos pasos                                 │
+│   Checklist para publicación en portafolio                                 │
+│                                                                              │
+│ • docs/Guia_Tableau.md                                                      │
+│   Tutorial paso a paso para crear dashboard en Tableau                     │
+│   40+ secciones con fórmulas, configuraciones y tips                       │
+│                                                                              │
+│ • docs/Como_Presentar_Portfolio.md                                          │
+│   Guía para presentar el proyecto profesionalmente                         │
+│   Incluye: elevator pitch, storytelling, preguntas de entrevista           │
+│                                                                              │
+│ • docs/Campos_Calculados_Tableau.md                                         │
+│   Referencia rápida de fórmulas para Tableau                               │
+│   Listo para copiar y pegar en el software                                 │
+│                                                                              │
+│ • requirements.txt                                                          │
+│   Dependencias de Python necesarias                                        │
+│   pandas, numpy, matplotlib, seaborn                                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 CÓMO USAR ESTE PROYECTO
+
+1️⃣ Instalar dependencias:
+   pip install -r requirements.txt
+
+2️⃣ Ejecutar pipeline:
+   python scripts/run_pipeline.py
+   (Seleccionar opción 1 en el menú)
+
+3️⃣ Crear dashboard en Tableau:
+   - Abrir Tableau Desktop
+   - Conectar a: output/envios_con_kpis.csv
+   - Seguir: docs/Guia_Tableau.md
+
+4️⃣ Publicar en portafolio:
+   - Seguir: docs/Como_Presentar_Portfolio.md
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 COLUMNAS EN EL DATASET PROCESADO (envios_con_kpis.csv)
+
+DATOS BÁSICOS (21 columnas originales):
+├── ID_Envio                      # Identificador único
+├── Fecha_Envio                   # Fecha de despacho
+├── Fecha_Entrega_Prometida       # SLA del transportista
+├── Fecha_Entrega_Real            # Fecha real (si entregado)
+├── Ciudad_Origen                 # 20 ciudades españolas
+├── Region_Origen                 # Región geográfica
+├── Ciudad_Destino                # Destino del envío
+├── Region_Destino                # Región destino
+├── Distancia_KM                  # Distancia calculada
+├── Transportista                 # 6 empresas
+├── Categoria_Producto            # 8 categorías
+├── Peso_KG                       # Peso del paquete
+├── Valor_Producto_EUR            # Valor declarado
+├── Costo_Envio_EUR               # Costo de operación
+├── Dias_Prometidos               # SLA en días
+├── Dias_Reales                   # Tiempo real (si entregado)
+├── Estado                        # Entregado/Retrasado/Devuelto/Perdido
+├── Lat_Origen, Lon_Origen        # Coordenadas GPS
+└── Lat_Destino, Lon_Destino      # Coordenadas GPS
+
+KPIs CALCULADOS (21 columnas nuevas):
+├── Lead_Time_Dias                # Tiempo real de entrega
+├── OTD                           # On-Time Delivery (1/0)
+├── OTD_Meta_Alcanzada            # Boolean meta 95%
+├── Coste_Por_KM                  # Eficiencia de ruta
+├── Coste_Por_KG                  # Eficiencia de peso
+├── Ingreso_Estimado_EUR          # 15% del valor producto
+├── Rentabilidad_EUR              # Ingreso - Costo
+├── Margen_Rentabilidad_Pct       # % de margen
+├── Dias_Retraso                  # Diferencia vs prometido
+├── Clasificacion_Retraso         # A Tiempo / Leve / Moderado / Severo
+├── Es_Devolucion                 # 1 si devuelto
+├── Año, Mes, Mes_Nombre          # Métricas temporales
+├── Trimestre                     # Q1-Q4
+├── Dia_Semana, Dia_Semana_Nombre # 0-6 / Lunes-Domingo
+├── Semana_Año                    # 1-52
+├── Ruta                          # "Origen → Destino"
+├── Densidad_Ruta                 # Frecuencia de la ruta
+└── Score_Desempeno               # Ranking transportista (0-100)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 KPIS PRINCIPALES MONITOREADOS
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ KPI                    │ Valor Actual  │ Meta      │ Estado               │
+├────────────────────────┼───────────────┼───────────┼──────────────────────┤
+│ OTD Rate               │ 100.00%       │ ≥ 95%     │ ✅ Cumplido         │
+│ Lead Time Promedio     │ 1.30 días     │ ≤ 3.5 días│ ✅ Excelente        │
+│ Costo Promedio         │ €95.33        │ Optimizar │ 📊 Monitorear       │
+│ Coste por KM           │ €0.181        │ Optimizar │ 📊 Monitorear       │
+│ Tasa de Devoluciones   │ 1.67%         │ < 3%      │ ✅ Bajo Control     │
+│ Rentabilidad           │ €-71.76       │ > 0       │ ⚠️ Mejorar          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+💡 INSIGHTS CLAVE IDENTIFICADOS
+
+🔍 ANÁLISIS GEOGRÁFICO:
+   • Galicia: Mayor costo (€137.58) y tiempo (1.82 días)
+   • Centro: Región más eficiente (€73.42)
+   • Barcelona → Granada: Ruta más frecuente (122 envíos)
+
+🚚 ANÁLISIS DE TRANSPORTISTAS:
+   • Mejor: Seur Express (Score 51.61, OTD 100%)
+   • A mejorar: DHL Express (Score 44.82, Costo más alto)
+   • Oportunidad: Reasignar rutas largas a transportistas premium
+
+📦 ANÁLISIS DE PRODUCTOS:
+   • Mayor devolución: Deportes (3%)
+   • Menor rentabilidad: Alimentación (€-91.58)
+   • Más rentable: Electrónica (€-35.04)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎓 HABILIDADES DEMOSTRADAS EN ESTE PROYECTO
+
+✅ Python Programming (Pandas, NumPy)
+✅ ETL & Data Engineering
+✅ Business Intelligence & KPI Design
+✅ Data Visualization (Tableau)
+✅ Supply Chain Analytics
+✅ Statistical Analysis
+✅ Data Quality Validation
+✅ Documentation & Communication
+✅ Problem-Solving & Critical Thinking
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📞 SOPORTE
+
+¿Preguntas? Consulta:
+├── README.md (documentación completa)
+├── INICIO_RAPIDO.md (guía de 3 pasos)
+├── docs/Guia_Tableau.md (tutorial Tableau)
+└── RESUMEN_PROYECTO.md (estado actual)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Versión: 1.0
+Estado: ✅ PRODUCCIÓN READY
+Fecha: Enero 2026
+Licencia: MIT
+
+═══════════════════════════════════════════════════════════════════════════════
